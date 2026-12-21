@@ -1,19 +1,37 @@
 #!/usr/bin/env bash
 # shellcheck disable=SC2034
 
-iso_name="archlinux"
-iso_label="ARCH_$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y%m)"
-iso_publisher="Arch Linux <https://archlinux.org>"
-iso_application="Arch Linux Live/Rescue DVD"
-iso_version="$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y.%m.%d)"
+# ISO metadata
+iso_name="game-theme-arch"
+iso_label="GTA_LIVE"
+iso_publisher="Game Theme Arch Project <https://github.com/YamiKageTM/game-theme-arch>"
+iso_application="Game Theme Arch Live Environment"
+iso_version="0.1.0"
+
+# Installation directory
 install_dir="arch"
-bootmodes=('bios.syslinux'
-           'uefi.systemd-boot')
+
+# Target architecture
+arch="x86_64"
+
+# Build configuration
+buildmodes=('iso')
+bootmodes=('uefi.systemd-boot')
+
+# Package management
 pacman_conf="pacman.conf"
+
+# Root filesystem image
 airootfs_image_type="squashfs"
 airootfs_image_tool_options=('-comp' 'xz' '-Xbcj' 'x86,arm64' '-b' '1M' '-Xdict-size' '1M')
+
+# Bootstrap compression
 bootstrap_tarball_compression=('zstd' '-c' '-T0' '--auto-threads=logical' '--long' '-19')
+
+# ARM64 kernel parameters
 kernel_params_aarch64="clk_ignore_unused pd_ignore_unused arm64.nopauth"
+
+# File permissions
 file_permissions=(
   ["/etc/shadow"]="0:0:400"
   ["/root"]="0:0:750"
