@@ -75,8 +75,9 @@ application preferences or workflow.
 - [x] Prepare the build environment
 - [x] Install the Arch Linux base system
 - [x] Configure UEFI boot
-- [ ] Create a custom Archiso profile
-- [ ] Build the first bootable ISO
+- [x] Create a custom Archiso profile
+- [x] Build the first bootable ISO
+- [x] Verify offline UEFI boot
 - [ ] Integrate Hyprland
 - [ ] Develop the Quickshell interface
 - [ ] Implement the theme engine
