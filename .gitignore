@@ -10,6 +10,10 @@
 *.pkg.tar.*
 *.src.tar.*
 
+# Makepkg build directories
+/packages/*/src/
+/packages/*/pkg/
+
 # Build artifacts
 *.iso
 *.iso.sig

@@ -1,0 +1,13 @@
+pkgname=game-theme-arch-branding
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Default text logo for Game Theme Arch'
+arch=('any')
+url='https://github.com/YamiKageTM/game-theme-arch'
+license=('GPL-3.0-or-later')
+source=('logo.txt')
+sha256sums=('dcd387dcb7cdb42774db217b4f6a06d46622d8c0a5c32be2c82016c7de8dfb1c')
+package() {
+    install -Dm644 "$srcdir/logo.txt" \
+        "$pkgdir/usr/share/game-theme-arch/branding/logo.txt"
+}
