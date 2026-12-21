@@ -1,0 +1,53 @@
+# Archiso build directories
+/work/
+/output/
+/logs/
+
+# Generated package repository
+/repository/
+
+# Generated packages
+*.pkg.tar.*
+*.src.tar.*
+
+# Build artifacts
+*.iso
+*.iso.sig
+*.img
+*.squashfs
+
+# Virtual machines
+*.vmdk
+*.vmx
+*.vmem
+*.vmsn
+*.vmsd
+*.nvram
+*.qcow2
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local environment
+.env
+.env.*
+.local/
+
+# Credentials and private keys
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.git-credentials
+
+# Editor settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
